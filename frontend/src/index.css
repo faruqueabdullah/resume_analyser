@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import '@flaticon/flaticon-uicons/css/all/all.css';
+
+
+body, html{
+  background-color: #202020;
+}
+
+@theme {
+  /* Single custom color */
+  --color-dark: #161616;
+  --color-offwhite: #FAF9F6;
+
+}
+
+.button{
+  color: white;
+  width: 100%;
+  background-color: rgb(253, 8, 61);
+  padding: 5px ;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 300ms ease-in-out;
+}
+
+.button:hover{
+  opacity: calc(80%);
+}
+.button:disabled{
+  opacity:calc(60%);
+  cursor:not-allowed
+}
+
+input{
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #807f7f;
+  border-radius: 5px;
+}
+
+input:focus{
+  outline: none;
+  border-color: var(--color-dark);
+}
